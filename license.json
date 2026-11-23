@@ -1,0 +1,17 @@
+{
+  "status": "active",
+  "message": "",
+  "command_id": 1795469961621,
+  "updated_at": "2026-11-23T21:39:21.621Z",
+  "announcement": {
+    "id": 0,
+    "text": "",
+    "type": "info"
+  },
+  "version": {
+    "min_required": "1.0.0",
+    "latest": "1.0.7",
+    "url": ""
+  },
+  "wipe": false
+}
